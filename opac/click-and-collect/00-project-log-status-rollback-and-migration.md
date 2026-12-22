@@ -132,6 +132,7 @@ Patron clicks **Reserve**. When the book is returned (desk or SIP), check-in tra
 | OPACUserCSS (OPAC v8.2, live by 14 Nov 2026) | `../legacy/v8.1/OPACUserCSS_V8.1.paste.css` | `../legacy/v8.2/OPACUserCSS_V8.2.paste.css` |
 | OPACUserJS (OPAC v8.3, when pasted) | `../legacy/v8.2/OPACUserJS_V8.2.paste.js` | `../current/OPACUserJS_V8.3.paste.js` (Part E unchanged; cart label in Part I) |
 | OPACUserCSS (OPAC v8.3, when pasted) | `../legacy/v8.2/OPACUserCSS_V8.2.paste.css` | `../current/OPACUserCSS_V8.3.paste.css` |
+| Library AJSK, opening hours (22 Dec 2026, for OPAC v9) | Mon–Sat 08:00–21:30, Sunday blank | Mon–Sat **09:00**–21:30, Sunday blank. Tentative. Nothing else on the record changed. Koha uses these only for loans counted in hours, and there are none |
 | Pref OPACStarRatings (optional, v8.2) | record the current value here before changing | no |
 | OPACUserJS Part E (with OPAC v7, when pasted) | v2.2, `legacy/02-opac-userjs-click-and-collect-buttons-and-dialog_v2.2.js` | Part E of `../current/OPACUserJS_V8.1.js` (v2.4 code) |
 | IntranetUserJS | empty | Click & Collect staff block |
