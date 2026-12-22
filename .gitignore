@@ -4,3 +4,6 @@ package-lock.json
 *.log
 __pycache__/
 test-results/
+
+# Server notes, backups and reader counts. This repository is public: never commit them.
+private/
